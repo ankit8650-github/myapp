@@ -30,7 +30,7 @@ import './HeroSection.css';
 
 const HeroSection = () => {
   return (
-    <div className="hero mt-5" >
+    <div className="hero mt-auto d-flex align-items-center" >
       <div className="overlay">
         <h1>Big Atom Pty Ltd</h1>
         <p>

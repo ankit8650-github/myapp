@@ -9,7 +9,7 @@ const NavigationBar = () => {
       <Container>
       {/* Logo Brand */}
         <Navbar.Brand href="#">
-          <img src={logo} alt="Big Atom Pvt Ltd" height="90" />
+          <img src={logo} alt="Big Atom Pvt Ltd" height="80" />
         </Navbar.Brand>
 
         {/* Toggle Button for Mobile */}

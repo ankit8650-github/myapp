@@ -32,13 +32,11 @@ const VendorRegistration = () => {
                   <Row className="mb-3">
                     <Col md={6}>
                       <Form.Group controlId="fullName">
-                        <Form.Label>Full Name *</Form.Label>
                         <Form.Control type="text" placeholder="Enter full name" required />
                       </Form.Group>
                     </Col>
                     <Col md={6}>
                       <Form.Group controlId="companyName">
-                        <Form.Label>Company Name *</Form.Label>
                         <Form.Control type="text" placeholder="Enter company name" required />
                       </Form.Group>
                     </Col>
@@ -47,20 +45,17 @@ const VendorRegistration = () => {
                   <Row className="mb-3">
                     <Col md={6}>
                       <Form.Group controlId="phoneNumber">
-                        <Form.Label>Phone Number *</Form.Label>
                         <Form.Control type="text" placeholder="Enter phone number" required />
                       </Form.Group>
                     </Col>
                     <Col md={6}>
                       <Form.Group controlId="email">
-                        <Form.Label>Email *</Form.Label>
                         <Form.Control type="email" placeholder="Enter email" required />
                       </Form.Group>
                     </Col>
                   </Row>
 
                   <Form.Group controlId="message" className="mb-3">
-                    <Form.Label>Write Your Message *</Form.Label>
                     <Form.Control as="textarea" rows={3} placeholder="Enter your message" required />
                   </Form.Group>
 
