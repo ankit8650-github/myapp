@@ -46,7 +46,7 @@ const Services = () => {
     </Row>
 
       {/* Mission & Vision in a Single Row */}
-      <Row className="align-items-center text-center text-md-start">
+      <Row className="align-items-center text-center text-md-start mt-5">
         {/* Mission */}
         <Col md={4} className="mb-4">
           <h3 className="fw-bold text-primary">Shredded Tire Export</h3>
