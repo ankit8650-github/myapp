@@ -37,7 +37,7 @@ const NavigationBar = () => {
 
         {/* Right: Phone Number & Icon */}
         <div className="d-flex align-items-center">
-          <span className="fw-bold me-2">+91-9935055590</span>
+          <span className="fw-bold me-2">+61-421960783</span>
           <FaMobileAlt size={20} />
         </div>
       </Container>
