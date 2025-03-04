@@ -1,0 +1,36 @@
+.brand-carousel {
+    padding: 50px 0;
+    background: linear-gradient(135deg, #004d32, #008043);
+    text-align: center;
+  }
+  
+  .brand-slide img {
+    width: 150px;
+    height: 80px;
+    display: block;
+    margin: auto;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Responsive Styling */
+  @media (max-width: 1024px) {
+    .brand-slide img {
+      width: 140px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .brand-slide img {
+      width: 120px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .brand-slide img {
+      width: 100px;
+    }
+  }
+  
