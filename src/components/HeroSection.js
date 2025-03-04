@@ -31,7 +31,7 @@ import './HeroSection.css';
 const HeroSection = () => {
   return (
     <div className="hero mt-auto d-flex align-items-center" >
-      <div className="overlay">
+      <div className="overlay mt-5">
         <h1>Big Atom Pty Ltd</h1>
         <p>
           Leading Australian company specializing in the export of shredded waste tires.
