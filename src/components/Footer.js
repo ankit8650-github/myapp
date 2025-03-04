@@ -12,7 +12,7 @@ const Footer = () => {
       {/* Social Media Links */}
       <div className="mb-3">
         <a
-          href="https://www.facebook.com"
+          href="https://www.facebook.com/litostindiainfotech"
           target="_blank"
           rel="noopener noreferrer"
           className="text-white mx-3"
@@ -21,7 +21,7 @@ const Footer = () => {
         </a>
 
         <a
-          href="https://www.instagram.com"
+          href="https://www.instagram.com/litostindia/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-white mx-3"
@@ -30,7 +30,7 @@ const Footer = () => {
         </a>
 
         <a
-          href="https://www.twitter.com"
+          href="http://x.com/litostindia"
           target="_blank"
           rel="noopener noreferrer"
           className="text-white mx-3"
