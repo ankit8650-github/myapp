@@ -4,7 +4,7 @@ import { Carousel } from "react-bootstrap";
 // Import images
 import Img1 from "../assets/productimage1.jpeg"
 import Img2 from "../assets/productimage2.jpeg"
-import Img3 from "../assets/productimage3.jpg"
+import Img3 from "../assets/productimage5.jpg"
 import Img4 from "../assets/productimage4.jpeg"
 import Img5 from "../assets/vendor.jpg";
 
