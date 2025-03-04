@@ -11,7 +11,7 @@ const Services = () => {
     <Container id="products" className="my-5">
       {/* Section Heading */}
       <h1 className="text-center">Our Services</h1>
-      <p className="text-center">
+      <p className="text-center"style={{textAlign:"justify"}}>
         We are looking for long-term collaborations with tire recyclers in Australia for the procurement of shredded tires. We offer door pickup and take care of all the paperwork, ensuring a smooth and hassle-free process. Feel free to connect with us to discuss further.
       </p>
 

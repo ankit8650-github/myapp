@@ -44,22 +44,9 @@ const Footer = () => {
 
       {/* Copyright Text */}
       <p>© 2025 Big Atom Pvt Ltd. All rights reserved.</p>
-      <p>Designed By <a href="https://www.litostindia.in">Litost India</a>.</p>
+      <p>Designed By <a href="https://www.litostindia.in" style={{color:"white"}}>Litost India</a>.</p>
     </footer>
   );
 };
 
 export default Footer;
-
-
-// import React from "react";
-
-// const Footer = () => {
-//   return (
-//     <footer className="bg-dark text-white text-center py-3">
-//       <p>© 2025 Big Atom Pvt Ltd. All rights reserved.</p>
-//     </footer>
-//   );
-// };
-
-// export default Footer;
