@@ -45,6 +45,9 @@ const ContactUs = () => {
             <a href="https://bigatom.com.au" className="text-dark text-decoration-none fw-bold">
               bigatom.com.au
             </a>
+            <hr/>
+            <a href="mailto:bigatom.australia@gmail.com" className="text-dark text-decoration-none fw-bold">
+            bigatom.australia@gmail.com</a>
           </div>
         </Card.Body>
       </Card>

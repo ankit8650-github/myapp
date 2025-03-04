@@ -2,10 +2,10 @@ import React from "react";
 import { Carousel } from "react-bootstrap";
 
 // Import images
-import Img1 from "../assets/background.jpg";
-import Img2 from "../assets/productImage1.jpg";
-import Img3 from "../assets/productImage2.jpg";
-import Img4 from "../assets/productImage3.jpg";
+import Img1 from "../assets/productimage1.jpeg"
+import Img2 from "../assets/productimage2.jpeg"
+import Img3 from "../assets/productimage3.jpg"
+import Img4 from "../assets/productimage4.jpeg"
 import Img5 from "../assets/vendor.jpg";
 
 const ProductImage = () => {

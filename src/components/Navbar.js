@@ -1,15 +1,24 @@
 import React from "react";
 import { Navbar, Nav, Container } from "react-bootstrap";
 import { FaMobileAlt } from "react-icons/fa";
-import logo from "../assets/logo.png"; // Update path to your logo
+import logo from "../assets/bigatom.jpg"; // Update path to your logo
 
 const NavigationBar = () => {
   return (
-    <Navbar expand="lg" fixed="top" className="bg-white shadow-sm py-3">
+    <Navbar 
+      expand="lg" 
+      fixed="top" 
+      className="bg-white shadow-sm py-3"
+      style={{ borderBottom: "2px solid #ddd" }} // 2px bottom border added
+    >
       <Container>
-      {/* Logo Brand */}
-        <Navbar.Brand href="#">
-          <img src={logo} alt="Big Atom Pvt Ltd" height="80" />
+        {/* Logo Brand */}
+        <Navbar.Brand href="#" className="d-flex align-items-center">
+          <img
+            src={logo}
+            alt="Big Atom Pvt Ltd"
+            style={{ height: "90px", width: "auto" }} // Increased size without affecting navbar padding
+          />
         </Navbar.Brand>
 
         {/* Toggle Button for Mobile */}
@@ -37,4 +46,3 @@ const NavigationBar = () => {
 };
 
 export default NavigationBar;
-
