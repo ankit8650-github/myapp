@@ -17,7 +17,7 @@ const WhyChooseUs = () => {
   ];
 
   return (
-    <Container className="why-choose-us text-center">
+    <Container id="whychooseus" className="why-choose-us text-center">
       <h2 className="fw-bold mb-5">Why Choose Us</h2>
       <Row className="justify-content-center">
         {features.map((feature, index) => (

@@ -21,6 +21,7 @@ const NavigationBar = () => {
             <Nav.Link href="#about" className="px-3 text-dark">About</Nav.Link>
             <Nav.Link href="#products" className="px-3 text-dark">Products</Nav.Link>
             <Nav.Link href="#vendor" className="px-3 text-dark">Vendor Registration</Nav.Link>
+            <Nav.Link href="#whychooseus" className="px-3 text-dark">Why Choose Us</Nav.Link>
             <Nav.Link href="#contact" className="px-3 text-dark">Contact Us</Nav.Link>
           </Nav>
         </Navbar.Collapse>
