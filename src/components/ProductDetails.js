@@ -10,8 +10,7 @@ const VendorRegistration = () => {
         <Container className="py-5">
           <h2 className="text-white text-center">Vendor Registration</h2>
           <p className="text-center text-white">
-            We have a regular requirement of scrap tyres in Baled / Shredded / 3 Cut, 
-            for Exporters & Suppliers from USA, UK, Europe, Australia, UAE. Please connect.
+          We are looking for long-term collaborations with tire recyclers in Australia for the procurement of shredded tires. We offer door pickup and take care of all the paperwork, ensuring a smooth and hassle-free process. Feel free to connect with us to discuss further.
           </p>
 
           <Row className="align-items-center mt-4">
