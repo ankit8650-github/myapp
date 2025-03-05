@@ -24,6 +24,21 @@ const ContactUs = () => {
               <FaPhoneAlt className="me-3 text-primary" size={20} />
               <span>+61-421960783</span>
             </div>
+            <hr />
+            <div className="d-flex align-items-center mb-3">
+              <FaPhoneAlt className="me-3 text-primary" size={20} />
+              <span>+61-0415451777 - Mr.Ramsi</span>
+            </div>
+            <hr />
+            <div className="d-flex align-items-center mb-3">
+              <FaPhoneAlt className="me-3 text-primary" size={20} />
+              <span>+61-0415950055 - Mr.Kay</span>
+            </div>
+            <hr />
+            <div className="d-flex align-items-center mb-3">
+              <FaPhoneAlt className="me-3 text-primary" size={20} />
+              <span>+61-0421960783 - Mr.Pankaj</span>
+            </div>
             <div className="d-flex align-items-center mb-3">
               <FaEnvelope className="me-3 text-primary" size={20} />
               <span>info@bigatom.com.au</span>
