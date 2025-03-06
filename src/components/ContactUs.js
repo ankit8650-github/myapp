@@ -23,7 +23,7 @@ const ContactUs = () => {
             <hr />
             <div className="d-flex align-items-center mb-3">
               <FaPhoneAlt className="me-3 text-primary" size={20} />
-              <span>+61-0415451777 - Mr.Ramsi</span>
+              <span>+61-0415451777 - Mr.  Ramsi</span>
             </div>
             <hr />
             <div className="d-flex align-items-center mb-3">
@@ -52,14 +52,14 @@ const ContactUs = () => {
             bigatom.australia@gmail.com</a>
             <hr/>
             <div className="d-flex align-items-center mb-3">
-              <FaPhoneAlt className="me-3 text-primary" size={20} />
-              <span>+61-421960783- Mr.Pankaj</span>
+            <span><FaPhoneAlt className="me-2 text-primary" size={20} />
+              +61-421960783</span>
+              <span style={{paddingLeft:"11px"}}><FaPhoneAlt className="me-2 text-primary" size={20} />
+              +61-0415950055</span>
             </div>
-            <hr />
-            <div className="d-flex align-items-center mb-3">
-              <FaPhoneAlt className="me-3 text-primary" size={20} />
-              <span>+61-0415950055 - Mr.Kay</span>
-            </div>
+                        <div className="d-flex align-items-center mb-3">
+
+              </div>
           </div>
           
         </Card.Body>
