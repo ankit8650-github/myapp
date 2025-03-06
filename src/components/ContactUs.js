@@ -11,10 +11,10 @@ const ContactUs = () => {
         <Row>
           {/* Left Side */}
           <Col md={5} className="p-4" style={{ backgroundColor: "#cfe2f3" }}>
-            <img src={logo} alt="Big Atom Logo" className="mb-3" height="50" />
-            <h4 className="fw-bold">Mr. Chaitanya Sah</h4>
+            <img src={logo} alt="Big Atom Logo" className="mb-3" width="100%" height="220px" />
+            {/* <h4 className="fw-bold">Mr. Chaitanya Sah</h4>
             <h4 className="fw-bold">Mr. Pankaj Bobby</h4>
-            <p className="text-muted fw-bold">Director</p>
+            <p className="text-muted fw-bold">Director</p> */}
           </Col>
 
           {/* Right Side */}
@@ -23,18 +23,9 @@ const ContactUs = () => {
             <hr />
             <div className="d-flex align-items-center mb-3">
               <FaPhoneAlt className="me-3 text-primary" size={20} />
-              <span>+61-421960783- Mr.Pankaj</span>
-            </div>
-            <hr />
-            <div className="d-flex align-items-center mb-3">
-              <FaPhoneAlt className="me-3 text-primary" size={20} />
               <span>+61-0415451777 - Mr.Ramsi</span>
             </div>
             <hr />
-            <div className="d-flex align-items-center mb-3">
-              <FaPhoneAlt className="me-3 text-primary" size={20} />
-              <span>+61-0415950055 - Mr.Kay</span>
-            </div>
             <div className="d-flex align-items-center mb-3">
               <FaEnvelope className="me-3 text-primary" size={20} />
               <span>info@bigatom.com.au</span>
@@ -59,7 +50,18 @@ const ContactUs = () => {
             <hr/>
             <a href="mailto:bigatom.australia@gmail.com" className="text-dark text-decoration-none fw-bold">
             bigatom.australia@gmail.com</a>
+            <hr/>
+            <div className="d-flex align-items-center mb-3">
+              <FaPhoneAlt className="me-3 text-primary" size={20} />
+              <span>+61-421960783- Mr.Pankaj</span>
+            </div>
+            <hr />
+            <div className="d-flex align-items-center mb-3">
+              <FaPhoneAlt className="me-3 text-primary" size={20} />
+              <span>+61-0415950055 - Mr.Kay</span>
+            </div>
           </div>
+          
         </Card.Body>
       </Card>
     </Container>
